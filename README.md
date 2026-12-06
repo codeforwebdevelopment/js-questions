@@ -22,6 +22,22 @@ I'm Sam, and I'm passionate about product engineering and web development. I cre
 ### About the app
 TS/JS interview questions. You can use these concepts anywhere in programming frontend, backend.
 
+### Interactive Docs & Live Playground (VitePress)
+This workspace includes an interactive VitePress documentation site with live in-browser JavaScript, TypeScript, and HTML/DOM playgrounds plus "Predict the Output" quizzes.
+
+```bash
+# 1. Install dependencies
+npm install
+
+# 2. Start the interactive docs locally (auto-generates pages for all JS/TS/HTML files)
+npm run docs:dev
+
+# 3. Build static site for deployment (e.g. GitHub Pages / Netlify / Vercel)
+npm run docs:build
+```
+
+Whenever you add a new `.js`, `.ts`, or `.html` file to any topic folder, running `npm run docs:dev` or `npm run docs:generate` automatically adds it to the sidebar with its own runnable playground.
+
 ### Repo url
 https://github.com/sunny7899/js-questions.git
 

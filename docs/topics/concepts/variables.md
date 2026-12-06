@@ -1,0 +1,19 @@
+---
+title: "Variables"
+---
+
+# Variables
+
+Source file: `concepts/variables.js`
+
+
+<JsPlayground
+  title="concepts/variables.js"
+  language="js"
+  height="460px"
+  code-base64="DQp2YXIgbnVtYmVyID0gNTANCmNvbnNvbGUubG9nKG51bWJlcikgLy8gNTANCg0KdmFyIG51bWJlciA9IDEwMA0KY29uc29sZS5sb2cobnVtYmVyKSAvLyAxMDANCnZhciBudW1iZXIgPSA1MA0KDQpmdW5jdGlvbiBwcmludCgpIHsNCiAgdmFyIHNxdWFyZSA9IG51bWJlciAqIG51bWJlcg0KICBjb25zb2xlLmxvZyhzcXVhcmUpDQp9DQoNCmNvbnNvbGUubG9nKG51bWJlcikgLy8gNTANCg0KcHJpbnQoKSAvLyAyNTAwDQpmdW5jdGlvbiBwcmludCgpIHsNCiAgdmFyIG51bWJlciA9IDUwDQogIHZhciBzcXVhcmUgPSBudW1iZXIgKiBudW1iZXINCiAgY29uc29sZS5sb2coc3F1YXJlKQ0KfQ0KDQpwcmludCgpIC8vIDI1MDANCg0KY29uc29sZS5sb2cobnVtYmVyKQ0KDQpjb25zb2xlLmxvZyhudW1iZXIpIC8vIHVuZGVmaW5lZA0KDQp2YXIgbnVtYmVyID0gNTANCg0KY29uc29sZS5sb2cobnVtYmVyKSAvLyA1MA0KZnVuY3Rpb24gcHJpbnQoKSB7DQogIGxldCBzcXVhcmUgPSBudW1iZXIgKiBudW1iZXINCg0KICBsZXQgbnVtYmVyID0gNTANCn0NCg0KY29uc29sZS5sb2coNSAqIDMgLSAyKTsNCmNvbnNvbGUubG9nKCgzICogNikgJSAyKTsNCmNvbnNvbGUubG9nKDUgKyA3IC0gMSk7DQpjb25zb2xlLmxvZygoNCArIDkpICogNCk7DQoNCmxldCB4ID0gNTsNCmNvbnNvbGUubG9nKCsreCk7DQpjb25zb2xlLmxvZyh4KysgLyAzKTsNCg=="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

@@ -1,0 +1,19 @@
+---
+title: "DOM Traversing Manipulation"
+---
+
+# DOM Traversing Manipulation
+
+Source file: `DOM/DOM-Traversing-Manipulation.js`
+
+
+<JsPlayground
+  title="DOM/DOM-Traversing-Manipulation.js"
+  language="js"
+  height="460px"
+  code-base64="ZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiZGl2LmNhcHRpb24iKTsNCg0KZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaDEiKS50ZXh0Q29udGVudDsNCg0KZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiZGl2ID4gcCIpOw0KDQpkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCJhW3RhcmdldF0iKTsNCg0KZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiYSIpLmNsaWNrKCk7DQoNCmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIiNkZW1vIikuaW5uZXJIVE1MDQoNCmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImgyLCBoMyIpLnN0eWxlLmJhY2tncm91bmRDb2xvciA9ICJyZWQiOw0KDQpjb25zb2xlLmxvZyhkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgibXlIZWFkaW5nIikuY2xhc3NOYW1lKQ0KDQpjb25zdCBoMSA9IGRvY3VtZW50LmdldEVsZW1lbnRzQnlUYWdOYW1lKCJoMSIpOw0KDQpjb25zdCBwID0gZG9jdW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWUoInAiKVswXTsNCg0KY29uc3QgdWwgPSBkb2N1bWVudC5nZXRFbGVtZW50c0J5VGFnTmFtZSgidWwiKVswXTsNCg0KY29uc29sZS5sb2coaDEpDQoNCg0KDQoNCi8vIElmIHlvdSB3YW50IHRvIGNoZWNrIGEgcGFydGljdWxhciB0YWcgeW91IGNhbiBkbyB0aGF0DQpjb25zb2xlLmxvZyhkb2N1bWVudC5oZWFkKQ0KLy8gSXQgd2lsbCByZXR1cm4gSGVhZCB0YWcNCg0KDQo="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

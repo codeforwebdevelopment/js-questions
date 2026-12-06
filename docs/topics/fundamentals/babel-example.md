@@ -1,0 +1,20 @@
+---
+title: "BABEL Example"
+---
+
+# BABEL Example
+
+Source file: `BABEL-example.JS`
+
+> Polyfill for Array.prototype.includes(
+
+<JsPlayground
+  title="BABEL-example.JS"
+  language="js"
+  height="460px"
+  code-base64="Ly8gUG9seWZpbGwgZm9yIEFycmF5LnByb3RvdHlwZS5pbmNsdWRlcygNCiAgICBpZiAoIUFycmF5LnByb3RvdHlwZS5pbmNsdWRlcykgew0KICAgICAgICBBcnJheS5wcm90b3R5cGUuaW5jbHVkZXMgPSBmdW5jdGlvbihzZWFyY2hFbGVtZW50KSB7DQogICAgICAgICAgICBmb3IgKHZhciBpID0gMDsgaSA8IHRoaXMubGVuZ3RoOyBpKyspIHsNCiAgICAgICAgICAgICAgICBpZiAodGhpc1tpXSA9PT0gc2VhcmNoRWxlbWVudCkgew0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH07DQogICAgfQ0KICAgIA0KICAgIA0KICAgIA0KICAgIA0KICAgIFsxLCAyLCA5OV0ubWFwKG51bSA9PiBjb25zb2xlLmxvZyhudW0pKTsNCiAgICAvLyBnaXZlcyB1czoNCiAgICBbMSwgMiwgOTldLm1hcChmdW5jdGlvbihudW0pIHsNCiAgICAgICAgcmV0dXJuIGNvbnNvbGUubG9nKG51bSk7DQogICAgfSk7DQogICAgDQogICAgKHgsIHkpID0+IHsNCiAgICAgICAgcmV0dXJuIHggKyB5DQogICAgfTsNCiAgICAvLyBCYWJlbCBnaXZlcyB1cyB0aGlzOg0KICAgIChmdW5jdGlvbih4LCB5KSB7DQogICAgICAgIHJldHVybiB4ICsgeTsNCiAgICB9KQ=="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

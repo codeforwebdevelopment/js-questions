@@ -1,0 +1,438 @@
+[
+  {
+    "text": "Fundamentals & Browser APIs (10)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "BABEL Example",
+        "link": "/topics/fundamentals/babel-example"
+      },
+      {
+        "text": "Debugging",
+        "link": "/topics/fundamentals/debugging"
+      },
+      {
+        "text": "Math Functions",
+        "link": "/topics/fundamentals/math-functions"
+      },
+      {
+        "text": "Navigator",
+        "link": "/topics/fundamentals/navigator"
+      },
+      {
+        "text": "Operators",
+        "link": "/topics/fundamentals/operators"
+      },
+      {
+        "text": "Stringtoboolean",
+        "link": "/topics/fundamentals/stringtoboolean"
+      },
+      {
+        "text": "Timer",
+        "link": "/topics/fundamentals/timer"
+      },
+      {
+        "text": "Tricky",
+        "link": "/topics/fundamentals/tricky"
+      },
+      {
+        "text": "URL Handling",
+        "link": "/topics/fundamentals/url-handling"
+      },
+      {
+        "text": "Window Object",
+        "link": "/topics/fundamentals/window-object"
+      }
+    ]
+  },
+  {
+    "text": "Core JS Concepts (22)",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Call Apply Bind",
+        "link": "/topics/concepts/call-apply-bind"
+      },
+      {
+        "text": "Callback API To Promises",
+        "link": "/topics/concepts/callback-api-to-promises"
+      },
+      {
+        "text": "Callbacks",
+        "link": "/topics/concepts/callbacks"
+      },
+      {
+        "text": "Closure",
+        "link": "/topics/concepts/closure"
+      },
+      {
+        "text": "Cookies",
+        "link": "/topics/concepts/cookies"
+      },
+      {
+        "text": "Datetime",
+        "link": "/topics/concepts/datetime"
+      },
+      {
+        "text": "Error Handling",
+        "link": "/topics/concepts/error-handling"
+      },
+      {
+        "text": "Event Loop",
+        "link": "/topics/concepts/event-loop"
+      },
+      {
+        "text": "Function Types",
+        "link": "/topics/concepts/function-types"
+      },
+      {
+        "text": "Functions",
+        "link": "/topics/concepts/functions"
+      },
+      {
+        "text": "Higher Order",
+        "link": "/topics/concepts/higher-order"
+      },
+      {
+        "text": "Iterator",
+        "link": "/topics/concepts/iterator"
+      },
+      {
+        "text": "Loops",
+        "link": "/topics/concepts/loops"
+      },
+      {
+        "text": "Polyfill",
+        "link": "/topics/concepts/polyfill"
+      },
+      {
+        "text": "Promise To Async Await",
+        "link": "/topics/concepts/promise-to-async-await"
+      },
+      {
+        "text": "Promise",
+        "link": "/topics/concepts/promise"
+      },
+      {
+        "text": "Prototype",
+        "link": "/topics/concepts/prototype"
+      },
+      {
+        "text": "Recursion",
+        "link": "/topics/concepts/recursion"
+      },
+      {
+        "text": "Scope",
+        "link": "/topics/concepts/scope"
+      },
+      {
+        "text": "Throttling Debouncing",
+        "link": "/topics/concepts/throttling-debouncing"
+      },
+      {
+        "text": "Variable Hoisting",
+        "link": "/topics/concepts/variable-hoisting"
+      },
+      {
+        "text": "Variables",
+        "link": "/topics/concepts/variables"
+      }
+    ]
+  },
+  {
+    "text": "Array Methods (11)",
+    "collapsed": false,
+    "items": [
+      {
+        "text": "Array Methods",
+        "link": "/topics/array/array-methods"
+      },
+      {
+        "text": "Every",
+        "link": "/topics/array/every"
+      },
+      {
+        "text": "Filter",
+        "link": "/topics/array/filter"
+      },
+      {
+        "text": "Find",
+        "link": "/topics/array/find"
+      },
+      {
+        "text": "FindIndex",
+        "link": "/topics/array/findindex"
+      },
+      {
+        "text": "Map",
+        "link": "/topics/array/map"
+      },
+      {
+        "text": "Reduce",
+        "link": "/topics/array/reduce"
+      },
+      {
+        "text": "Slice",
+        "link": "/topics/array/slice"
+      },
+      {
+        "text": "Some",
+        "link": "/topics/array/some"
+      },
+      {
+        "text": "Sort",
+        "link": "/topics/array/sort"
+      },
+      {
+        "text": "Splice",
+        "link": "/topics/array/splice"
+      }
+    ]
+  },
+  {
+    "text": "Objects (4)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Entries",
+        "link": "/topics/object/entries"
+      },
+      {
+        "text": "Obj Methods",
+        "link": "/topics/object/obj-methods"
+      },
+      {
+        "text": "Object Instantiation",
+        "link": "/topics/object/object-instantiation"
+      },
+      {
+        "text": "Object DefineProperties",
+        "link": "/topics/object/object-defineproperties"
+      }
+    ]
+  },
+  {
+    "text": "Strings (1)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "String Methods",
+        "link": "/topics/strings/string-methods"
+      }
+    ]
+  },
+  {
+    "text": "ES6+ Features (6)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Async Programming",
+        "link": "/topics/es6/async-programming"
+      },
+      {
+        "text": "Destructuring",
+        "link": "/topics/es6/destructuring"
+      },
+      {
+        "text": "HashMap",
+        "link": "/topics/es6/hashmap"
+      },
+      {
+        "text": "Set",
+        "link": "/topics/es6/set"
+      },
+      {
+        "text": "Spread Operator",
+        "link": "/topics/es6/spread-operator"
+      },
+      {
+        "text": "Weakmap",
+        "link": "/topics/es6/weakmap"
+      }
+    ]
+  },
+  {
+    "text": "OOP & Prototypes (8)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Class",
+        "link": "/topics/oops/class"
+      },
+      {
+        "text": "Classes",
+        "link": "/topics/oops/classes"
+      },
+      {
+        "text": "Constructor",
+        "link": "/topics/oops/constructor"
+      },
+      {
+        "text": "Getter Setter",
+        "link": "/topics/oops/getter-setter"
+      },
+      {
+        "text": "Inheritance Composition",
+        "link": "/topics/oops/inheritance-composition"
+      },
+      {
+        "text": "Models",
+        "link": "/topics/oops/models"
+      },
+      {
+        "text": "Multiple Inheritance",
+        "link": "/topics/oops/multiple-inheritance"
+      },
+      {
+        "text": "Object",
+        "link": "/topics/oops/object"
+      }
+    ]
+  },
+  {
+    "text": "DOM Manipulation (2)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "DOM Traversing Manipulation",
+        "link": "/topics/dom/dom-traversing-manipulation"
+      },
+      {
+        "text": "DOM",
+        "link": "/topics/dom/dom"
+      }
+    ]
+  },
+  {
+    "text": "Browser Events (2)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Index",
+        "link": "/topics/events/events-html"
+      },
+      {
+        "text": "Index",
+        "link": "/topics/events/events-js"
+      }
+    ]
+  },
+  {
+    "text": "Error Handling (2)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Handling Errors",
+        "link": "/topics/handling-error/handling-errors"
+      },
+      {
+        "text": "Index",
+        "link": "/topics/handling-error/handling-error-html"
+      }
+    ]
+  },
+  {
+    "text": "TypeScript (15)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Async Await",
+        "link": "/topics/ts/async-await"
+      },
+      {
+        "text": "Bridge Pattern",
+        "link": "/topics/ts/bridge-pattern"
+      },
+      {
+        "text": "Bridge",
+        "link": "/topics/ts/bridge"
+      },
+      {
+        "text": "Class",
+        "link": "/topics/ts/class"
+      },
+      {
+        "text": "Composite",
+        "link": "/topics/ts/composite"
+      },
+      {
+        "text": "Data Types",
+        "link": "/topics/ts/data-types"
+      },
+      {
+        "text": "Declaration Variables",
+        "link": "/topics/ts/declaration-variables"
+      },
+      {
+        "text": "Decorators",
+        "link": "/topics/ts/decorators"
+      },
+      {
+        "text": "Enumeration",
+        "link": "/topics/ts/enumeration"
+      },
+      {
+        "text": "Generics Example",
+        "link": "/topics/ts/generics-example"
+      },
+      {
+        "text": "Interfaces",
+        "link": "/topics/ts/interfaces"
+      },
+      {
+        "text": "Readonly",
+        "link": "/topics/ts/readonly"
+      },
+      {
+        "text": "Static",
+        "link": "/topics/ts/static"
+      },
+      {
+        "text": "Type Guards",
+        "link": "/topics/ts/type-guards"
+      },
+      {
+        "text": "Typings Interfaces",
+        "link": "/topics/ts/typings-interfaces"
+      }
+    ]
+  },
+  {
+    "text": "Practice Questions (8)",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "Q1",
+        "link": "/topics/questions/q1"
+      },
+      {
+        "text": "Q2",
+        "link": "/topics/questions/q2"
+      },
+      {
+        "text": "Q3 Q3",
+        "link": "/topics/questions/q3-q3"
+      },
+      {
+        "text": "Q3 Q3",
+        "link": "/topics/questions/q3-q3-js"
+      },
+      {
+        "text": "Q4",
+        "link": "/topics/questions/q4"
+      },
+      {
+        "text": "Q5",
+        "link": "/topics/questions/q5"
+      },
+      {
+        "text": "Reverse String",
+        "link": "/topics/questions/reverse-string"
+      },
+      {
+        "text": "Tricky Questions",
+        "link": "/topics/questions/tricky-questions"
+      }
+    ]
+  }
+]

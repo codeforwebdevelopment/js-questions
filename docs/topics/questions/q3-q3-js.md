@@ -1,0 +1,19 @@
+---
+title: "Q3 Q3"
+---
+
+# Q3 Q3
+
+Source file: `questions/q3/q3.js`
+
+
+<JsPlayground
+  title="questions/q3/q3.js"
+  language="js"
+  height="460px"
+  code-base64="DQoNCg0KY29uc3QgdGhpcmRJdGVtID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgibGkiKTsNCnRoaXJkSXRlbS5jbGFzc0xpc3QuYWRkKCJ0aHJlZSIpOw0KZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiI3RvZG8tbGlzdCIpLmFwcGVuZENoaWxkKHRoaXJkSXRlbSk7IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIiN0b2RvLWxpc3QiKS5jbGFzc0xpc3QuYWRkKCJ0ZXh0Iik7DQpkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCJsaSIpDQouZm9yRWFjaCgoZWxlbWVudCkgPT4gZWxlbWVudC5jbGFzc0xpc3QuYWRkKCJ0ZXh0IikpOw0KZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgiLnRleHQiKQ0KLmZvckVhY2goKGVsZW1lbnQpID0+IChlbGVtZW50LnRleHRDb250ZW50ID0gIkhlbGxvIFdvcmxkIikpOw0KLy8gU2VsZWN0IHRoZSBiZXN0IG9wdGlvbjoNCkEuDQpCLg0KQy4NCkQuDQpkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCIjdG9kby1saXN0IikuYXBwZW5kQ2hpbGQodGhpcmRJdGVtKTsNCmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIiN0b2RvLWxpc3QiKS5jbGFzc0xpc3QuYWRkKCJ0ZXh0Iik7DQpkb2N1bWVudA0KLnF1ZXJ5U2VsZWN0b3JBbGwoImxpIikNCi5mb3JFYWNoKChlbGVtZW50KSA9PiBlbGVtZW50LmNsYXNzTGlzdC5hZGQoInRleHQiKSk7DQpkb2N1bWVudA0KLnF1ZXJ5U2VsZWN0b3JBbGwoIi50ZXh0IikNCi5mb3JFYWNoKChlbGVtZW50KSA9PiAoZWxlbWVudC50ZXh0Q29udGVudCA9ICJIZWxsbyBXb3JsZCIpKTsNCg=="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

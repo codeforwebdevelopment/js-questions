@@ -1,0 +1,20 @@
+---
+title: "Higher Order"
+---
+
+# Higher Order
+
+Source file: `concepts/higher-order.js`
+
+> values
+
+<JsPlayground
+  title="concepts/higher-order.js"
+  language="js"
+  height="460px"
+  code-base64="Ly8gdmFsdWVzDQpjb25zdCBudW1iZXIgPSAxOw0KY29uc3QgZ3JlZXRpbmcgPSAnSGVsbG8nOw0KDQovLyBmdW5jdGlvbiBkZWNsYXJhdGlvbg0KZnVuY3Rpb24gZm9vKCkgew0KcmV0dXJuICdiYXInOw0KfQ0KDQovLyBuYW1lZCBmdW5jdGlvbiBleHByZXNzaW9uIC0gcG9zc2libGUNCi8vIGJlY2F1c2UgZnVuY3Rpb25zIGFyZSBmaXJzdC1jbGFzcw0KLy8gYW5kIHRoZXJlZm9yZSB1c2FibGUgYXMgdmFsdWVzDQpjb25zdCBvdGhlckZvbyA9IGZ1bmN0aW9uKCkgew0KcmV0dXJuICdiYXInOw0KfTsNCg0KLy8gdXNpbmcgYXJyb3cgZnVuY3Rpb25zIGFuZCBpbXBsaWNpdCByZXR1cm4NCmNvbnN0IGFub3RoZXJGb28gPSAoKSA9PiAnYmFyJzsNCg0KbnVtYmVyOyAvLyAxDQpncmVldGluZzsgLy8gJ0hlbGxvJw0KZm9vKCk7IC8vICdiYXInDQpvdGhlckZvbygpOyAvLyAnYmFyJw0KYW5vdGhlckZvbygpOyAvLyAnYmFyJw0KDQovLyBGdW5jdGlvbnMgdGhhdCByZXR1cm4gZnVuY3Rpb25zIG9yIHRha2UgZnVuY3Rpb25zIGFzIGlucHV0IGFyZSBjYWxsZWQgSGlnaGVyLU9yZGVyIEZ1bmN0aW9ucy4NCg0KY29uc3QgaWRlbnRpdHkgPSB4ID0+IHg7DQoNCmlkZW50aXR5KDEpOyAvLyAxDQovLyBVc2VkIGFzIEhpZ2hlci1PcmRlciBGdW5jdGlvbg0KaWRlbnRpdHkoZm9vKTsNCi8vIMaSIGZvbygpIHsNCi8vIHJldHVybiAnYmFyJzsNCi8vIH0NCmlkZW50aXR5KGZvbykoKTsgLy8gJ2Jhcic="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

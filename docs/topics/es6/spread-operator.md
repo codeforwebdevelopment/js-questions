@@ -1,0 +1,19 @@
+---
+title: "Spread Operator"
+---
+
+# Spread Operator
+
+Source file: `es6/spread_operator.js`
+
+
+<JsPlayground
+  title="es6/spread_operator.js"
+  language="js"
+  height="420px"
+  code-base64="DQpjb25zdCBhcnIyID0gWzExLCBbMjIsIDMzXSwgWzQ0LCA1NV0sIDY2XTsNCmNvbnN0IGZsYXRBcnIgPSBbXS5jb25jYXQoLi4uYXJyMik7IC8vPT4gWzExLCAyMiwgMzMsIDQ0LCA1NSwgNjZdDQpjb25zb2xlLmxvZyhmbGF0QXJyKQ0KDQpmdW5jdGlvbiBmbGF0dGVuQXJyYXkoYXJyKSB7DQpjb25zdCBmbGF0dGVuZWQgPSBbXS5jb25jYXQoLi4uYXJyKTsNCnJldHVybiBmbGF0dGVuZWQuc29tZShpdGVtID0+IEFycmF5LmlzQXJyYXkoaXRlbSkpID8gZmxhdHRlbkFycmF5KGZsYXR0ZW5lZCkgOiBmbGF0dGVuZWQ7DQp9DQoNCmNvbnN0IGFycjMgPSBbMTEsIFsyMiwgMzNdLCBbNDQsIFs1NSwgNjYsIFs3NywgWzg4XV0sIDk5XV1dOw0KY29uc3QgZmxhdEFycjIgPSBmbGF0dGVuQXJyYXkoYXJyMyk7DQpjb25zb2xlLmxvZyhmbGF0QXJyMikgIA0KDQpsZXQgb2JqZWN0MSA9IHsgYTogMSwgYjogMiwgYzogMyB9DQpsZXQgb2JqZWN0MiA9IHsgYjogMzAsIGM6IDQwLCBkOiA1MCB9DQpsZXQgbWVyZ2VkID0geyAuLi5vYmplY3QxLCAuLi5vYmplY3QyIH0NCmNvbnNvbGUubG9nKG1lcmdlZCkgLy8ge2E6MSwgYjozMCwgYzo0MCwgZDo1MH0NCmNvbnN0IGFycmF5ID0gWydhJywgJ2InLCAnYycsICdkJywgJ2UnXQ0KY29uc3QgbmV3QXJyYXkgPSBbMSwgLi4uYXJyYXksIDIsIDNdOw0KY29uc29sZS5sb2cobmV3QXJyYXkpOyAvLyBbMSwgImEiLCAiYiIsICJjIiwgImQiLCAiZSIsIDIsIDNd"
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

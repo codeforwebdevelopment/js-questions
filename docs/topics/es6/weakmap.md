@@ -1,0 +1,20 @@
+---
+title: "Weakmap"
+---
+
+# Weakmap
+
+Source file: `es6/weakmap.js`
+
+> Here the businessList is private member to city module
+
+<JsPlayground
+  title="es6/weakmap.js"
+  language="js"
+  height="460px"
+  code-base64="DQovLyBIZXJlIHRoZSBidXNpbmVzc0xpc3QgaXMgcHJpdmF0ZSBtZW1iZXIgdG8gY2l0eSBtb2R1bGUNCmNvbnN0IGJ1c2luZXNzTGlzdCA9IG5ldyBXZWFrTWFwKCk7DQoNCi8vIEhlcmUgQ2l0eSB1c2VzIHRoZSBidXNpbmVzc0xpc3QgbWVtYmVyIGFzIGl04oCZcyBpbiBzYW1lIG1vZHVsZQ0KY2xhc3MgQ2l0eSB7DQogICAgY29uc3RydWN0b3IoKSB7DQogICAgICAgIGJ1c2luZXNzTGlzdC5zZXQodGhpcywgWydQaXp6YSBIdXQnLCAnRG9taW5vcycsICdTdHJlZXQgUGl6emEnXSk7DQogICAgfQ0KDQogICAgLy8gcHVibGljIG1ldGhvZCB0byBhY2Nlc3MgdGhlIHByaXZhdGUg4oCYYnVzaW5lc3NMaXN04oCZDQogICAgZ2V0QnVzaW5lc3NMaXN0KCkgew0KICAgICAgICByZXR1cm4gYnVzaW5lc3NMaXN0LmdldCh0aGlzKTsNCiAgICB9DQoNCiAgICAvLyBwdWJsaWMgbWV0aG9kIHRvIGFkZCBidXNpbmVzcyB0byDigJhidXNpbmVzc0xpc3TigJkNCiAgICBhZGRCdXNpbmVzcyhidXNpbmVzcykgew0KICAgICAgICBidXNpbmVzc0xpc3QuZ2V0KHRoaXMpLnB1c2goYnVzaW5lc3MpOw0KICAgIH0NCn0NCmNvbnN0IGNpdHkgPSBuZXcgQ2l0eSgpOw0KY29uc3QgbGkgPSBjaXR5LmdldEJ1c2luZXNzTGlzdCgpOw0KY29uc29sZS5sb2cobGkpOw=="
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::

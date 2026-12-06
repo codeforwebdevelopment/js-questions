@@ -1,0 +1,19 @@
+---
+title: "Error Handling"
+---
+
+# Error Handling
+
+Source file: `concepts/error_handling.js`
+
+
+<JsPlayground
+  title="concepts/error_handling.js"
+  language="js"
+  height="460px"
+  code-base64="DQpmdW5jdGlvbiB0ZXN0KCl7DQp0cnkgew0KICAgIG5vbkV4aXN0ZW50RnVuY3Rpb24oKTsNCiAgICAvLyB0aHJvdyBuZXcgVHlwZUVycm9yKCJvb3BzIik7DQogIH0gY2F0Y2ggKGVycm9yKSB7DQogICAgLy8gY29uc29sZS5lcnJvcihlcnJvcik7DQogICAgaWYgKGVycm9yIGluc3RhbmNlb2YgUmFuZ2VFcnJvcikgew0KICAgICAgICAvLyBzdGF0ZW1lbnRzIHRvIGhhbmRsZSB0aGlzIHZlcnkgY29tbW9uIGV4cGVjdGVkIGVycm9yDQogICAgICB9IGVsc2Ugew0KICAgICAgICB0aHJvdyBlcnJvcjsgLy8gcmUtdGhyb3cgdGhlIGVycm9yIHVuY2hhbmdlZA0KICAgICAgfQ0KICAgIC8vIEV4cGVjdGVkIG91dHB1dDogUmVmZXJlbmNlRXJyb3I6IG5vbkV4aXN0ZW50RnVuY3Rpb24gaXMgbm90IGRlZmluZWQNCiAgICAvLyAoTm90ZTogdGhlIGV4YWN0IG91dHB1dCBtYXkgYmUgYnJvd3Nlci1kZXBlbmRlbnQpDQogIH0NCn0NCi8vIHRlc3QoKQ0KDQp0cnkgew0KICAgIHRyeSB7DQogICAgLy8gICB0aHJvdyBuZXcgRXJyb3IoIm9vcHMiKTsNCiAgICBjb25zb2xlLmxvZyhhKQ0KICAgIH0gY2F0Y2ggKGV4KSB7DQogICAgICBjb25zb2xlLmVycm9yKCJpbm5lciIsIGV4Lm1lc3NhZ2UpOw0KICAgICAgdGhyb3cgZXg7DQogICAgfSANCiAgfSBjYXRjaCAoZXgpIHsNCiAgICBjb25zb2xlLmVycm9yKCJvdXRlciIsIGV4Lm1lc3NhZ2UpOw0KICB9DQoNCg0KICAvLyBub2RlIGVycm9yX2hhbmRsaW5nLmpz"
+/>
+
+::: tip Experiment!
+Edit the code above and click **▶ Run** (or press `Ctrl+Enter`) to test your own changes. Click **Reset** anytime to restore the original snippet.
+:::
